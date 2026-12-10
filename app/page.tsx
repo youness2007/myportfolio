@@ -287,25 +287,26 @@ export default function Home() {
             <p className="muted">
               Maîtrise de l&apos;architecture Laravel / React ainsi que de la modélisation et gestion de bases de données.
             </p>
+            <br></br>
 
             <div className="skills" role="list">
               <div role="listitem" className="skill">
-                <div className="donut" style={{ "--val": 90 }}><span>90%</span></div>
+                <div className="donut" style={{ "--val": 90 } as React.CSSProperties}><span>90%</span></div>
                 <p><strong>Front-End</strong><br /><span className="muted">HTML5, CSS3, JS, React.js, Bootstrap</span></p>
               </div>
 
               <div role="listitem" className="skill">
-                <div className="donut" style={{ "--val": 85 }}><span>85%</span></div>
+                <div className="donut" style={{ "--val": 85 } as React.CSSProperties}><span>85%</span></div>
                 <p><strong>Back-End</strong><br /><span className="muted">PHP, Laravel, Python</span></p>
               </div>
 
               <div role="listitem" className="skill">
-                <div className="donut" style={{ "--val": 85 }}><span>85%</span></div>
+                <div className="donut" style={{ "--val": 85 } as React.CSSProperties}><span>85%</span></div>
                 <p><strong>Bases de données</strong><br /><span className="muted">MySQL, MongoDB</span></p>
               </div>
 
               <div role="listitem" className="skill">
-                <div className="donut" style={{ "--val": 80 }}><span>80%</span></div>
+                <div className="donut" style={{ "--val": 80 } as React.CSSProperties}><span>80%</span></div>
                 <p><strong>Outils &amp; Environnements</strong><br /><span className="muted">Git, GitHub, Jira</span></p>
               </div>
             </div>
